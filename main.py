@@ -2,6 +2,8 @@ from data import database
 from frontend import menu
 
 
+import utils.transport
+import utils.session
 def main():
     try:
         database.connect()
